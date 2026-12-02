@@ -489,7 +489,7 @@
       <span class="chip"><span class="zh">財務會計（GL、AR/AP、信用核准、匯率重評價）</span><span class="en">Accounting (GL, AR/AP, credit approval, FX revaluation)</span></span>
       <span class="chip"><span class="zh">業務銷售 / CRM（報價、利潤分潤）</span><span class="en">Sales / CRM (quotation, profit sharing)</span></span>
       <span class="chip"><span class="zh">人資系統</span><span class="en">HR Systems</span></span>
-      <span class="chip"><span class="zh">企業級多資料庫 API 閘道</span><span class="en">Enterprise Multi-DB API Gateway</span></span>
+      <span class="chip"><span class="zh">多資料庫整合與審核流程</span><span class="en">Multi-Database Integration &amp; Approval Workflows</span></span>
       <span class="chip"><span class="zh">ESG 碳排分攤計算</span><span class="en">ESG Carbon Allocation</span></span>
     </div>
   </section>
@@ -540,10 +540,12 @@
           <span class="tl-meta">2025–2026 · 156 commits</span>
         </div>
         <ul>
-          <li><span class="zh">獨立設計並開發「年度經營計畫平台」API（.NET 6 / ABP Framework / EF Core）與前端（Vue 3 / Element Plus / Pinia）</span><span class="en">Independently designed &amp; built the Annual Business Plan Platform API (.NET 6 / ABP / EF Core) and its Vue 3 / Element Plus / Pinia frontend</span></li>
-          <li><span class="zh">打造整合 10+ 個獨立資料庫的統一 API 閘道，並完成多層級審核（PreReview/BRB Review）流程</span><span class="en">Built a unified API gateway integrating 10+ independent databases, plus a multi-tier PreReview/BRB review workflow</span></li>
+          <li><span class="zh">主導開發「年度經營計畫平台」：從簡單的需求文件出發，透過使用者訪談釐清業務流程；後端 API 與資料庫設計獨立完成（39 支 API），主導前端主要頁面，並負責上線教學</span><span class="en">Led development of the Annual Business Plan Platform: turned a brief requirements doc into a full workflow through user interviews; built the backend API (39 endpoints) and database design solo, led the main frontend pages, and ran go-live training</span></li>
+          <li><span class="zh">在公司既有、整合 10+ 個資料庫的 API 平台上擴充新模組：以跨庫查詢整合 4 個資料庫的組織、人員與權限資料，並串接內部服務自動帶入前 10 個月營運實績，使用者不必手動彙整</span><span class="en">Extended the company's existing 10+-database API platform with a new module: cross-database queries over 4 databases for org, staff and permission data, plus an internal service integration that pulls the last 10 months of operating actuals automatically</span></li>
+          <li><span class="zh">設計「草稿 → 初審 → BRB 審核 → 退回／接受」多層級審核流程，各狀態自動寄信通知對應主管，取代原本的紙本／Email 簽核</span><span class="en">Designed a multi-tier Draft → Pre-review → BRB review → send-back / accept workflow with automatic email notifications at each step, replacing paper and email sign-off</span></li>
+          <li><span class="zh">以 SQL View 整合角色、區域、年度審核小組三種權限來源，控制每人可看／可改的站點；以 SQL Function 依類別權重自動計算審核分數，規則變更只需改一處</span><span class="en">Unified role, region and annual-review-group permissions in one SQL view to control per-station read/edit access; a SQL function computes category-weighted review scores so rule changes touch one place</span></li>
         </ul>
-        <div class="tl-stack"><span class="chip accent">.NET 6</span><span class="chip accent">ABP</span><span class="chip accent">Vue 3</span><span class="chip accent">Pinia</span></div>
+        <div class="tl-stack"><span class="chip accent">.NET 6</span><span class="chip accent">ABP</span><span class="chip accent">EF Core</span><span class="chip accent">SQL Server</span><span class="chip accent">Vue 3</span></div>
       </div>
 
       <div class="tl-item">
