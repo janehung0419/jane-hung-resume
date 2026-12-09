@@ -512,11 +512,12 @@
       <div class="tl-item">
         <div class="tl-head">
           <span class="tl-title">ValuePlus 3.0</span>
-          <span class="tl-meta">2017–2026 · 718 commits</span>
+          <span class="tl-meta">2017–2026 · 964 commits</span>
         </div>
         <ul>
           <li><span class="zh">開發與重構空/海運出口單據模組（AE HAWB/MAWB、OE MBL/HBL），從 0 到 1 建置 CBTF 報關融資模組</span><span class="en">Built &amp; refactored air/ocean export document modules (AE HAWB/MAWB, OE MBL/HBL); built the CBTF customs-brokerage/trade-finance module from scratch</span></li>
           <li><span class="zh">修正 GL/AR/AP 核心會計邏輯，含匯率重評價、信用憑證簽發控管、供應商申請流程</span><span class="en">Fixed core GL/AR/AP logic, incl. FX revaluation, credit-note issuance control, vendor application workflows</span></li>
+          <li><span class="zh">新增空運 Billing Party，存檔時自動把艙單資料送到第三方站點；開發海運 Carrier Booking 頁，並參與 eBL 電子提單功能</span><span class="en">Added an air Billing Party that pushes manifest data to third-party stations on save; built the ocean Carrier Booking page and contributed to the eBL (electronic bill of lading) feature</span></li>
           <li><span class="zh">近 9 年持續配合 SonarCloud 維持程式碼品質，為系統最長期核心貢獻者之一</span><span class="en">One of the longest-tenured contributors, maintaining code quality via SonarCloud for nearly 9 years</span></li>
         </ul>
         <div class="tl-stack"><span class="chip">.NET 4.8</span><span class="chip">MVC</span><span class="chip">EF6</span><span class="chip">Razor</span></div>
@@ -525,7 +526,7 @@
       <div class="tl-item">
         <div class="tl-head">
           <span class="tl-title">Dimerco Database</span>
-          <span class="tl-meta">2021–2026 · 351 commits</span>
+          <span class="tl-meta">2019–2026 · 338 commits</span>
         </div>
         <ul>
           <li><span class="zh">撰寫並維護橫跨 ValuePlus、Central、CSP、ACS、ReSM 等系統共用的資料庫商業邏輯</span><span class="en">Wrote &amp; maintained shared database business logic spanning ValuePlus, Central, CSP, ACS, ReSM</span></li>
@@ -537,7 +538,7 @@
       <div class="tl-item">
         <div class="tl-head">
           <span class="tl-title"><span class="zh">Home Portal 全端專案</span><span class="en">Home Portal (Full-Stack)</span></span>
-          <span class="tl-meta">2025–2026 · 156 commits</span>
+          <span class="tl-meta">2025–2026 · 98 commits</span>
         </div>
         <ul>
           <li><span class="zh">主導開發「年度經營計畫平台」：從簡單的需求文件出發，透過使用者訪談釐清業務流程；後端 API 與資料庫設計獨立完成（39 支 API），主導前端主要頁面，並負責上線教學</span><span class="en">Led development of the Annual Business Plan Platform: turned a brief requirements doc into a full workflow through user interviews; built the backend API (39 endpoints) and database design solo, led the main frontend pages, and ran go-live training</span></li>
@@ -550,8 +551,20 @@
 
       <div class="tl-item">
         <div class="tl-head">
+          <span class="tl-title"><span class="zh">財務自動化與代理商入口</span><span class="en">Finance Automation &amp; Agent Portal</span></span>
+          <span class="tl-meta">2025–2026</span>
+        </div>
+        <ul>
+          <li><span class="zh">獨立開發每日匯率自動抓取批次（Selenium），只補缺少的幣別組合，失敗可以安全重跑，並自動清理殘留的瀏覽器程序</span><span class="en">Solely built a daily exchange-rate batch (Selenium) that fetches only missing currency pairs, re-runs safely after failures, and cleans up orphaned browser processes</span></li>
+          <li><span class="zh">為海外代理商入口新增 AP 發票批次打包下載和 AR 上傳，用關帳期數限制下載範圍，並防止上傳檔案寫到允許的目錄以外</span><span class="en">Added bulk zipped AP invoice download and AR upload to the overseas agent portal, capping downloads by closed accounting periods and preventing uploads from escaping the allowed directory</span></li>
+        </ul>
+        <div class="tl-stack"><span class="chip">C#</span><span class="chip">Selenium</span><span class="chip">Web Forms</span><span class="chip">SQL Server</span></div>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-head">
           <span class="tl-title">ValuePlus 2.0</span>
-          <span class="tl-meta">2017–2026 · 232 commits</span>
+          <span class="tl-meta">2017–2026 · 284 commits</span>
         </div>
         <ul>
           <li><span class="zh">前代 Web Forms 系統，與 3.0 版雙軌並行維運，確保新舊系統邏輯一致</span><span class="en">Legacy Web Forms system, maintained in parallel with v3.0 to keep business logic consistent across both</span></li>
@@ -562,7 +575,7 @@
       <div class="tl-item">
         <div class="tl-head">
           <span class="tl-title">eSAM 2.0</span>
-          <span class="tl-meta">2018–2026 · 57 commits</span>
+          <span class="tl-meta">2018–2026 · 62 commits</span>
         </div>
         <ul>
           <li><span class="zh">業務銷售／報價／信用核准系統，處理利潤分潤與信用額度審核邏輯</span><span class="en">Sales / quotation / credit-approval system handling profit-share and credit-limit approval logic</span></li>
@@ -594,14 +607,14 @@
       </p>
       <div class="addl-chips">
         <span class="chip">POMS <span class="zh">（採購暨 OCR）</span><span class="en">(procurement + OCR)</span></span>
-        <span class="chip">ACS 2.0 <span class="zh">（會計）</span><span class="en">(accounting)</span></span>
+        <span class="chip">eCall <span class="zh">（倉儲派送）</span><span class="en">(warehouse dispatch)</span></span>
+        <span class="chip">eCall Booking</span>
         <span class="chip">CentralWebApi</span>
         <span class="chip">EDI Collection</span>
         <span class="chip">eContract</span>
         <span class="chip">MyDimerco <span class="zh">（客戶入口・Vue.js）</span><span class="en">(customer portal · Vue.js)</span></span>
         <span class="chip">eHRM / eHRD</span>
         <span class="chip">eAsset</span>
-        <span class="chip">GlobalRate</span>
         <span class="chip">DocumentCloud</span>
         <span class="chip">DimercoListen</span>
         <span class="chip">CubeDataUpdateProgram</span>
@@ -671,41 +684,47 @@
     window.print();
   });
 
-  // ---- full project ledger (source: 00-總覽與技能對應.md) ----
+  // ---- full project ledger (Jane's non-merge commits on all branches, as of 2026-12-09) ----
   var LEDGER = [
-    ["value-3.0","2017–2026",718,".NET 4.8 / MVC / EF6 / Razor"],
-    ["dimerco_database","2021–2026",351,"T-SQL (7+ systems)"],
-    ["valueplus2.0","2017–2026",232,".NET 4.8 / Web Forms / RDLC"],
-    ["homeapi","2025–2026",82,".NET 6 / ABP / EF Core"],
-    ["newhomeportal","2025–2026",74,"Vue 3 / Vite / Element Plus"],
-    ["esam-2.0","2018–2026",57,".NET / Web Forms"],
-    ["poms","2022–2024",27,".NET / Web Forms / OCR"],
-    ["valueplus-2.5","2021–2026",20,".NET / Web Forms (MFA gateway)"],
-    ["cubedataupdateprogram","2022–2026",18,".NET batch"],
-    ["acs-2.0","2024–2026",16,".NET / Web Forms (accounting)"],
-    ["centralwebapi","2022–2026",14,"ASP.NET Web API"],
-    ["edicollection","2026",13,".NET / EDI / MFA"],
-    ["b2bplugin_internal","2023–2024",12,".NET batch (eSAM)"],
+    ["value-3.0","2017–2026",964,".NET 4.8 / MVC / EF6 / Razor"],
+    ["dimerco_database","2019–2026",338,"T-SQL (7+ systems)"],
+    ["valueplus2.0","2017–2026",284,".NET 4.8 / Web Forms / RDLC"],
+    ["esam-2.0","2018–2026",62,".NET / Web Forms"],
+    ["homeapi","2025–2026",54,".NET 6 / ABP / EF Core"],
+    ["ecall","2019–2024",50,".NET MVC (warehouse dispatch)"],
+    ["newhomeportal","2025–2026",44,"Vue 3 / Vite / Element Plus"],
+    ["centralwebapi","2022–2026",23,"ASP.NET Web API"],
+    ["poms","2022–2024",17,".NET / Web Forms / OCR"],
+    ["cubedataupdateprogram","2019–2026",16,".NET batch"],
+    ["acs-2.0","2019–2026",15,".NET / Web Forms (accounting)"],
+    ["valueplus-2.5","2020–2026",15,".NET / Web Forms (MFA gateway)"],
+    ["ecallbooking","2018–2022",13,".NET / Web Forms (booking)"],
+    ["documentcloud","2019–2026",12,"C# / ASMX (document service)"],
     ["ehrm","2017–2026",12,".NET / Web Forms (HR)"],
-    ["centralfmsrpt","2025–2026",11,".NET / Web Forms (finance)"],
-    ["econtract","2018–2025",9,".NET / Web Forms (contracts)"],
-    ["mydimerco-vue","2023–2024",9,"Vue.js"],
-    ["eleave","2023–2026",7,"VB.NET+C# / Web Forms"],
-    ["globalrate","2025",6,"C# / 3rd-party API"],
-    ["dcmp","2025–2026",5,".NET / Web Forms (credit mgmt)"],
-    ["documentcloud","2021–2024",5,"C# / MailKit"],
-    ["ecall","2022–2024",5,".NET"],
-    ["ehrd","2026",5,".NET / Web Forms (MFA)"],
-    ["mydimerco-api","2023–2024",4,"C# (layered + unit tests)"],
-    ["autopsreport","2026",3,".NET / Web Forms (MFA)"],
-    ["dimercolisten","2025",3,"C# (mail listener)"],
-    ["easset","2026",3,"VB.NET / Web Forms (MFA)"],
-    ["generatepptforqbr","2023",3,"C# (PPT automation)"],
-    ["csp","2024",2,".NET / Web Forms"],
-    ["documentcloud-api","2026",2,"C# (modernized API)"],
-    ["valueplus2.5-core","2026",2,"C# (shared SDK)"],
-    ["autosendmail_globalcontract","2021",1,"C# (mail automation)"],
-    ["ecallbooking","2022",1,"C# (booking module)"]
+    ["b2bplugin_internal","2019–2024",11,".NET batch (eSAM)"],
+    ["edicollection","2026",10,".NET / EDI / MFA"],
+    ["dimbot","2022–2026",8,"Python crawler / C#"],
+    ["centralfmsrpt","2019–2026",7,".NET / Web Forms (finance)"],
+    ["econtract","2018–2025",7,".NET / Web Forms (contracts)"],
+    ["b2bplugin","2020–2026",5,".NET batch (FSU write-back)"],
+    ["globalrate","2025–2026",5,"C# / Selenium"],
+    ["hqesm","2021–2024",5,".NET / Web Forms"],
+    ["mydimerco-vue","2023–2024",5,"Vue.js"],
+    ["eleave","2020–2026",4,"VB.NET+C# / Web Forms"],
+    ["dcmp","2021–2026",3,".NET / Web Forms (credit mgmt)"],
+    ["dimbot_ocean","2024–2026",3,"C# (ocean tracking)"],
+    ["dimercolisten","2021–2025",3,"C# (mail listener)"],
+    ["autosendmail_globalcontract","2020–2021",2,"C# (mail automation)"],
+    ["csp","2019–2024",2,".NET / Web Forms"],
+    ["documentcloud-api","2026",2,".NET 8 API"],
+    ["documentcloud-vue","2026",2,"Vue.js"],
+    ["easset","2026",2,"VB.NET / Web Forms (MFA)"],
+    ["ehrd","2026",2,".NET / Web Forms (MFA)"],
+    ["generatepptforqbr","2023",2,"C# (PPT automation)"],
+    ["mydimerco-api","2023–2024",2,"C# (layered + unit tests)"],
+    ["autopsreport","2026",1,".NET / Web Forms (MFA)"],
+    ["monthlyauditreport","2020",1,"C# (report batch)"],
+    ["valueplus2.5-core","2026",1,"C# (shared SDK)"]
   ];
   var tbody = document.getElementById('ledgerBody');
   LEDGER.forEach(function(row){
